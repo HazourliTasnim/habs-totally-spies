@@ -15,7 +15,7 @@ and a part that belongs to the person, and ask which part physiology tracks.
 ## Answer
 
 **Mostly the kind of video, but a small, real part is the person.**
-On 22,533 trials from 314 participants (252 videos), always tested on people the
+On 22,531 trials from 314 participants (252 videos), always tested on people the
 model never saw:
 
 1. **No stimulus fingerprint.** Two people watching the same video do not have
