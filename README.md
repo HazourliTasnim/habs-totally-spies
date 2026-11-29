@@ -134,11 +134,30 @@ python simulate.py sim && python analysis.py sim   # same analysis on data with 
 
 ## Limitations
 
-- Effects are small: r = 0.08 means EEG explains under 1% of the individual variation.
-- The same person may appear under two IDs across cohorts; without a mapping, a few
-  people could be in both training and test.
-- Ratings are self-reports given after the video: what people *say* they felt.
-- 10 s videos leave little time for slow signals (skin conductance, heart rate).
+Each point says what it could change in our conclusion.
+
+- **The individual effect is small.** r = 0.08 means EEG explains under 1% of how a
+  person's rating differs from the others'. It is real at the group level, but it is far
+  from reading one person's feelings.
+- **Part of the individual deviation is just rating noise.** A person rating the same video
+  twice would not give exactly the same number, and that noise cannot be predicted. We have
+  no repeated ratings to measure it, so we do not know the maximum score that is reachable.
+  Our scores are a lower bound on what the signals carry.
+- **The same person may appear under two IDs across cohorts.** Without a mapping, a few
+  people could be in both training and test. This would make person-level scores look
+  *better*, not worse, so it cannot explain the weak results.
+- **"Never-seen videos" means never-seen themes.** Videos from different themes can still
+  look alike (light, faces, motion), so some video recognition could cross themes. The fact
+  that the same-video fingerprint is at chance (E1) makes this unlikely to matter much.
+- **Ratings are self-reports given after the video.** They show what people *say* they felt,
+  which can differ from what they felt while watching.
+- **Short windows and simple features.** 10 s videos leave little time for slow signals
+  (skin conductance, heart rate), and we used one window length and hand-crafted features.
+  A model on raw signals might find more; our nonlinear and Riemannian checks did not.
+- **Averages hide individuals.** Scores are averaged over people. They do not say whether a
+  minority of viewers is decoded well and the rest not at all.
+- **Correlation, not cause.** Even where EEG predicts the individual part, this does not show
+  that the measured activity produces the feeling.
 
 The original hackathon instructions (GPU platform, accounts) are in
 [HABS-BRAIN/habs-hackathon-template](https://github.com/HABS-BRAIN/habs-hackathon-template).
