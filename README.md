@@ -12,6 +12,15 @@ Every video here was watched by many people who reported different feelings
 about it. That lets us split a rating into a part shared by everyone (the video)
 and a part that belongs to the person, and ask which part physiology tracks.
 
+## Submission
+
+| | |
+| --- | --- |
+| Summary paper | [report/summary.pdf](report/summary.pdf) |
+| Slides | [report/slides.pptx](report/slides.pptx) |
+| Presentation video (10 min) | in the team Azure space |
+| Code | this repository |
+
 ## Answer
 
 **Mostly the kind of video, but a small, real part is the person.**
